@@ -10,3 +10,16 @@
     "url": "http://hello.world.com/example"
   }
 }
+
+{
+  "text": "반가워요.",
+  "photo": {
+    "url": "https://hello.photo.src",
+    "width": 640,
+    "height": 480
+  },
+  "message_button": {
+    "label": "네네.",
+    "url": "http://hello.world.com/example"
+  }
+}
